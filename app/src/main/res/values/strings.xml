@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Android Clima</string>
+    <string name="hint_ciudad">Ciudad</string>
+    <string name="ciudad_defecto">Bogotá</string>
+    <string name="btn_leer_rest">Leer REST</string>
+    <string name="titulo_resultado">Información REST leída</string>
+    <string name="error_ciudad_vacia">Ingresa una ciudad</string>
+    <string name="error_ciudad_no_encontrada">No se encontró la ciudad \"%1$s\"</string>
+    <string name="error_servidor">El servicio respondió con error %1$d</string>
+    <string name="error_conexion">Sin conexión: revisa tu internet</string>
+    <string name="label_sensacion">Sensación térmica: %1$.1f °C</string>
+    <string name="label_humedad">Humedad: %1$d %%</string>
+    <string name="label_viento">Viento: %1$.1f km/h</string>
+    <string name="label_hora">Actualizado: %1$s</string>
+    <string name="formato_temperatura">%1$.1f °C</string>
+</resources>

@@ -1,0 +1,47 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.cristianguzman.clima'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId "com.cristianguzman.clima"
+        minSdk 24
+        targetSdk 35
+        versionCode 1
+        versionName "1.0"
+    }
+
+    // Firma fija para que cada APK nuevo se instale encima del anterior
+    signingConfigs {
+        debug {
+            storeFile file('debug.keystore')
+            storePassword 'android'
+            keyAlias 'androiddebugkey'
+            keyPassword 'android'
+        }
+    }
+
+    buildTypes {
+        debug {
+            signingConfig signingConfigs.debug
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    implementation 'androidx.appcompat:appcompat:1.7.0'
+    implementation 'com.google.android.material:material:1.12.0'
+
+    // Retrofit: cliente HTTP para consumir servicios REST
+    implementation 'com.squareup.retrofit2:retrofit:2.11.0'
+    // Convertidor Gson: transforma el JSON de la respuesta en objetos Java
+    implementation 'com.squareup.retrofit2:converter-gson:2.11.0'
+}
